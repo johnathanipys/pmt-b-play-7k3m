@@ -1,0 +1,21 @@
+{
+  "name": "Paws & Milk Tea: A Hong Kong Diner",
+  "short_name": "Paws & Milk Tea",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#3d2616",
+  "theme_color": "#3d2616",
+  "icons": [
+    {
+      "src": "index.apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "index.icon.png",
+      "sizes": "144x144",
+      "type": "image/png"
+    }
+  ]
+}
